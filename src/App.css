@@ -213,6 +213,8 @@
   overflow: hidden; /* Prevents text from spilling out of the 100px width */
   border-radius: 6px;
   margin-top: 4px;
+  color: beige;
+  
 }
 
 .mini-img {
@@ -284,8 +286,8 @@
   
   background: radial-gradient(
     circle at top left, 
-    #22431b 0%, 
-    #162d1b 40%, 
+    #355c2d 0%, 
+    #1c3b23 40%, 
     #121212 100%
   ); 
 
@@ -307,11 +309,37 @@
 }
 .playlist-img{
   object-fit: cover;
-  height: 200px;
-  width: 200px;
+  height: 160px;
+  width: 160px;
+  border-radius: 8px;
+  margin-left: 14px;
+}
+.playlist-img1{
+  object-fit: cover;
+  height: 160px;
+  width: 160px;
   border-radius: 8px;
   margin-left: 14px;
 }
 .tit{
-  color:wheat;
+  
+  color:#e0e0a8;
+} 
+
+/* extra steps for  vertical scrollbar hide */
+
+/* and also add this to where we need to hide vertical scroll -->no-scrollbar (inside classname tailwind)*/
+@layer utilities {
+  /* Hide scrollbar for Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  /* Hide scrollbar for IE, Edge and Firefox */
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
+h4{
+  color: beige;
 }

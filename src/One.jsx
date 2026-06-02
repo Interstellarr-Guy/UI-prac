@@ -5,7 +5,7 @@ import Footer from './Footer'
 
 const One = () => {
   return (
-    <div className="min-h-screen  flex flex-col">
+    <div className="min-h-screen  flex flex-col overflow-hidden w-full">
   <Header />
   
     <Outlet /> 
